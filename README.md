@@ -10,7 +10,8 @@ An HTML/Canvas engine draws the fighters, a render script turns frames into an M
 - Optional prompt pack for AI video tools (Seedance / Higgsfield)
 
 ## Demo
-See the demo video in the Releases section (`demo_fight.mp4`).
+## Demo
+▶️ [Watch the demo video](media/demo_fight.mp4)
 
 ## Install
 ```bash
